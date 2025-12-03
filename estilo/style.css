@@ -1,6 +1,6 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Jersey+15&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
 
 :root {
     --cor1: #4E41C7;
@@ -35,7 +35,7 @@ header{
     text-align: center;
     color: white;
     padding: 40px;
-    font-family: "Jersey 15", 'base', "Lucida Console", "Courier New", Consolas, Monaco, monospace;
+    font-family: "Jersey 10", 'base', "Lucida Console", "Courier New", Consolas, Monaco, monospace;
     font-size: 4.5vw;
     text-transform: uppercase;
     box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.192);
@@ -47,9 +47,9 @@ nav{
     background-color: rgba(0, 0, 0, 0.39);
     padding: 15px;
     text-transform: uppercase;
-    font-family: "Jersey 15",'base', "Lucida Console", "Courier New", Consolas, Monaco, monospace;
+    font-family: "Jersey 10",'base', "Lucida Console", "Courier New", Consolas, Monaco, monospace;
     box-shadow: green;
-    font-size: 1.5vw;
+    font-size: 1.8vw;
 }
 
 .link{
@@ -105,8 +105,8 @@ section.imagem {
 section.imagem > .item > p{
     display: inline-block;
     background-color: rgba(0, 0, 0, 0.514);
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 60px;
+    padding-bottom: 60px;
     padding-left: 20px;
     padding-right: 20px;
     text-shadow: 2px 2px 0px black;
@@ -114,9 +114,9 @@ section.imagem > .item > p{
     top: 420px;
     left: 2.5vw;
     text-transform: uppercase;
-    font-size: 1.6em;
-    font-family: "Jersey 15",'base', "Lucida Console", "Courier New", Consolas, Monaco, monospace;
-    width: 400px;
+    font-size: 1.8em;
+    font-family: "Jersey 10",'base', "Lucida Console", "Courier New", Consolas, Monaco, monospace;
+    width: 420px;
     text-align: justify;
 }
 
@@ -177,7 +177,7 @@ aside > h1 {
     text-align: center;
     border-radius: 10px, 10x, 0px, 0px;
     text-transform: uppercase;
-    font-family: "Jersey 15",'base', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: "Jersey 10",'base', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 footer {
@@ -192,4 +192,36 @@ footer {
 footer strong:hover{
     text-decoration: underline;
     color: var(--cor1);
+}
+
+.tabela-download {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.2em;
+    text-align: center;
+    overflow: hidden;       /* Necessário para o border-radius funcionar */
+    border-radius: 10px;    /* As bordas arredondadas */
+}
+
+.tabela-download th {
+    background-color: var(--cor3);
+    color: white;
+    padding: 15px;
+}
+
+.tabela-download td {
+    padding: 15px;
+}
+
+.tabela-download tr:nth-child(odd) {
+    background-color: #f3f3f3;
+}
+
+.tabela-download tr:nth-child(even) {
+    background-color: #e7e7e7;
+}
+
+.tabela-download a {
+    color: blue;
+    font-weight: bold;
 }
